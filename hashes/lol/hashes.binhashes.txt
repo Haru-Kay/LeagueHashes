@@ -320166,6 +320166,8 @@ c560c971 Items/223069/Particles/223069_Indicator_Off
 73a260c5 Items/223142/Spells/223142Active
 8c90a4c9 Items/223143
 8f90a982 Items/223146
+8f92e819 Items/223150
+7808cf43 Items/223150/Spells/223150_FaerieMis
 8d92e4f3 Items/223152
 8c92e360 Items/223153
 9192eb3f Items/223156
@@ -320304,6 +320306,7 @@ b065f48c Items/228008
 b165f61f Items/228009
 246b2856 Items/228020
 09e43915 Items/228020/Spells/228020VisualDebuff
+2432f94b Items/229503
 d0a5e544 Items/2301
 d3a5e9fd Items/2302
 d2a5e86a Items/2303
@@ -367500,6 +367503,7 @@ de01e3d6 Perks/Styles/Domination/TreasureHunter/Particles/Perks_BountyHunter_Buf
 8ebb68a9 Perks/Styles/Domination/TreasureHunter/Particles/Perks_BountyHunter_Debuff
 7bbc3db9 Perks/Styles/Domination/TreasureHunter/Particles/Perks_TreasureHunter_GoldFX
 e0126da9 Perks/Styles/Domination/TreasureHunter/Particles/Perks_TreasureHunter_RewardMis
+ddb9cbb6 Perks/Styles/Domination/TreasureHunter/Spells/PerkBountyHunterVisualMissile
 4219e0ae Perks/Styles/Domination/UltimateHunter
 ed7643c3 Perks/Styles/Domination/ZombieWard
 5a85bca1 Perks/Styles/Domination/ZombieWard/Particles/Perks_CorruptedWard_Burst
@@ -367517,6 +367521,8 @@ f6483800 Perks/Styles/Inspiration/FirstStrike/Particles/Perks_FirstStrike_Buff
 48447528 Perks/Styles/Inspiration/FirstStrike/Particles/Perks_FirstStrike_GoldReward
 54aea24c Perks/Styles/Inspiration/FirstStrike/Particles/Perks_FirstStrike_Mis
 318ef408 Perks/Styles/Inspiration/FirstStrike/Particles/Perks_FirstStrike_Tar
+bc18ddc9 Perks/Styles/Inspiration/FirstStrike/Spells/FirstStrike_Mis1
+b918d910 Perks/Styles/Inspiration/FirstStrike/Spells/FirstStrike_Mis2
 08adff11 Perks/Styles/Inspiration/FuturesMarket
 575c29bd Perks/Styles/Inspiration/GlacialAugment
 272ec144 Perks/Styles/Inspiration/GlacialAugment/Particles/Perks_GlacialAugment_Beam
@@ -367574,6 +367580,10 @@ b9d49a49 Perks/Styles/Precision/LethalTempo/Particles/Perks_LethalTempo_PerfectM
 98ee6c7f Perks/Styles/Precision/LethalTempo/Particles/Perks_LethalTempo_Stack_5
 99ee6e12 Perks/Styles/Precision/LethalTempo/Particles/Perks_LethalTempo_Stack_6
 fdf701ac Perks/Styles/Precision/LethalTempo/Particles/Perks_LethalTempo_Tar
+720c64e1 Perks/Styles/Precision/LethalTempo/Spells/Perks_LethalTempo_Mis1
+6f0c6028 Perks/Styles/Precision/LethalTempo/Spells/Perks_LethalTempo_Mis2
+f8b50506 Perks/Styles/Precision/LethalTempo/Spells/Perks_LethalTempo_PerfectMis1
+f7b50373 Perks/Styles/Precision/LethalTempo/Spells/Perks_LethalTempo_PerfectMis2
 be5de13b Perks/Styles/Precision/PresenceOfMind
 5c9ea84a Perks/Styles/Precision/PresenceOfMind/Particles/Perks_PresenceOfMind_Mis
 b77611e0 Perks/Styles/Precision/PresenceOfMind/spells/PerkPresenceOfMindVisualMissile
@@ -367633,6 +367643,7 @@ a896314d Perks/Styles/Resolve/Demolish/Particles/Rework_Demolish_Decal_3
 1b8c1824 Perks/Styles/Resolve/Demolish/Particles/Rework_Demolish_Decal_3_Ally
 e4c7b250 Perks/Styles/Resolve/Demolish/Particles/Rework_Demolish_Target_Death_Ally_Child
 c78e9007 Perks/Styles/Resolve/Demolish/Particles/Rework_Demolish_Target_Death_Child
+07ef5c21 Perks/Styles/Resolve/Demolish/Spells/SR_2026_S1_DemolishCooldown
 b4797ae5 Perks/Styles/Resolve/FontOfLife
 454b79b8 Perks/Styles/Resolve/FontOfLife/Particles/Perks_FontofLife_Beam
 ed4143fd Perks/Styles/Resolve/FontOfLife/Particles/Perks_FontofLife_Heal
@@ -367675,6 +367686,7 @@ b05e8f4c Perks/Styles/Sorcery/ArcaneComet/Spells/Perks_ArcaneComet_Mis_Arc
 c3319dfe Perks/Styles/Sorcery/ArcaneComet/Spells/Perks_ArcaneComet_Mis_Idle
 4bf0dcfa Perks/Styles/Sorcery/DeathfireTouch/Particles/TargetBurn
 7c2b9cf8 Perks/Styles/Sorcery/DeathfireTouch/Particles/TargetBurnEnhanced
+f13d3e7a Perks/Styles/Sorcery/DeathfireTouch/Spells/DeathfireTouchBurn
 be4ec44e Perks/Styles/Sorcery/GatheringStorm
 d004c8ee Perks/Styles/Sorcery/GatheringStorm/Particles/Perks_GatheringStorm_Active
 9619d7b8 Perks/Styles/Sorcery/ManaflowBand
@@ -367692,6 +367704,7 @@ d57c3a8f Perks/Styles/Sorcery/NimbusCloak/Particles/Perks_NimbusCloak_Buff
 06740457 Perks/Styles/Sorcery/NullifyingOrb/Particles/Perks_NullifyingOrb_Shield_Break
 113fc6e8 Perks/Styles/Sorcery/PhaseRush/Particles/Perks_Spellslingers_Active
 eea6b391 Perks/Styles/Sorcery/PhaseRush/Particles/Perks_Spellslingers_Haste
+e87f781e Perks/Styles/Sorcery/PhaseRush/Spells/PhaseRushBuff
 34b3256c Perks/Styles/Sorcery/Scorch
 583806c5 Perks/Styles/Sorcery/Scorch/Particles/Perks_Scorch_Buildup
 3c0ebd9d Perks/Styles/Sorcery/Scorch/Particles/Perks_Scorch_GroundParticle

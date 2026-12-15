@@ -47373,9 +47373,11 @@ cb122438f478e086 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/com
 4ae721c0f8d4b5bd plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_fishball_base_variant5_tier1.ll_fishball_base_variant5.png
 905b3df22f8c3c54 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_fishball_base_variant5_tier1.png
 da9c1b5f032e1d13 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_floral_base_variant1_tier1.ll_floral_base_variant1.png
+1487c7ba613aedc7 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_floral_base_variant1_tier1.png
 e1ab98f93451cc5e plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_floral_base_variant2_tier1.ll_floral_base_variant2.png
 d47ba5fa98ca64ba plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_floral_base_variant3_tier1.ll_floral_base_variant3.png
 93e3b771162eb581 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_floral_base_variant4_tier1.ll_floral_base_variant4.png
+95d914a67c576a35 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_floral_base_variant4_tier1.png
 44e4e233b4af4cbe plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_gargoyle_blackmist_tier1.littlelegends_10_01.png
 969126e1e6c67969 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_gargoyle_blackmist_tier1.png
 1a4b5d2abe02faf1 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_gargoyle_blackmist_tier2.littlelegends_10_01.png
@@ -48478,6 +48480,7 @@ eafb87c97cd4cb1a plugins/rcp-be-lol-game-data/global/default/assets/loadouts/com
 6a7884a649ef92c7 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_penguknight_cosmic_spacegod_tier1.ll_pengu_cosmic_spacegod.png
 6313f4caf5862d70 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_penguknight_cosmic_spacegod_tier1.png
 e60bd16ed3adbc56 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_penguknight_cosmic_strategygod_tier1.ll_pengu_cosmic_strategygod.png
+cafdf7bce9e89d84 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_penguknight_cosmic_strategygod_tier1.png
 a772ecc55a3a828b plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_penguknight_dark_tier1.companions.png
 31d966be43b52879 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_penguknight_dark_tier1.png
 a0ce376530bebb02 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_penguknight_dark_tier2.companions.png
@@ -48899,6 +48902,7 @@ a17378302feb6383 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/com
 24345501ae1073b7 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_seaangel_base_varant5_tier1.ll_seaangel_base.png
 768d246f763c1bc6 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_seaangel_base_varant5_tier1.png
 744d9ac3dd1b3f5f plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_seaangel_ranked_ranked_tier1.ll_seaangel_ranked.png
+03593a78592d0cb0 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_seaangel_ranked_ranked_tier1.png
 4bb287efe3c0bb9d plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_sennabunny_beatmaker_tier1.9_22_little_legends.png
 eca0b042e87b8b0c plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_sennabunny_beatmaker_tier1.png
 ca6bd3dee1ab1f99 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_sennabunny_beatmaker_tier2.9_22_little_legends.png
@@ -49501,6 +49505,7 @@ aa263dd7b24bbb31 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/com
 2d90f6f0144c0001 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_spongefish_base_variant2_tier1.ll_spongefish_base_variant2.png
 6ba8e856d07b96e3 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_spongefish_base_variant2_tier1.png
 07f9d382bc0677eb plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_spongefish_base_variant3_tier1.ll_spongefish_base_variant3.png
+a4eac0cef375903a plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_spongefish_base_variant3_tier1.png
 4d0701fa2a5237e6 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_spongefish_base_variant4_tier1.ll_spongefish_base_variant4.png
 912113e06145017c plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_spongefish_base_variant4_tier1.png
 25c75dd653d30e91 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_starbunny_base_classic_tier1.ll_starbunny_base_classic.png
@@ -49603,6 +49608,7 @@ be0708acb4680923 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/com
 41f6df01b8bf1d92 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_tftavatar_magiccauldron_magiccauldron_tier1.ll_tftavatar_magiccauldron.png
 b0c918fff0a24a55 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_tftavatar_magiccauldron_magiccauldron_tier1.png
 75416e4a65ed4f70 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_tftavatar_mushroom_mushroom_tier1.ll_tftavatar_mushroom.png
+e3aaea3295732eca plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_tftavatar_mushroom_mushroom_tier1.png
 0e010722f7d110cc plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_tftavatar_noxes_noxes_tier1.ll_tftavatar_noxes.png
 1e22204ce6f9bee0 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_tftavatar_noxes_noxes_tier1.png
 3672dce0f18ae1e9 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/companions/tooltip_tftavatar_set11updatebattlepass_triumph_tier1.ll_tftavatar_set11updatebattlepass.png
@@ -54878,11 +54884,17 @@ bfb4337e0a8d56c0 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/sum
 4003d43e5ae615d2 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/summoneremotes/tft/10108_em_chibi_xayah_battlebat_imbatman_inventory.tft_accessories_1608.png
 fc83023d638455df plugins/rcp-be-lol-game-data/global/default/assets/loadouts/summoneremotes/tft/10109_em_ll_choncc_meep_cheektocheek_inventory.png
 6e8a630516d359d8 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/summoneremotes/tft/10109_em_ll_choncc_meep_cheektocheek_inventory.tft_accessories_1608.png
+f7ff332215eca567 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/summoneremotes/tft/10128_em_chibi_aatrox_salaryman_stonks_inventory.png
 5c02eb8c764f0170 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/summoneremotes/tft/10128_em_chibi_aatrox_salaryman_stonks_inventory.tft_accessories_1616.png
+fc42bce354fe2b6f plugins/rcp-be-lol-game-data/global/default/assets/loadouts/summoneremotes/tft/10129_em_ll_riversprite_mushroom_mushroomarmy_inventory.png
 f8e74ef3f1251f49 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/summoneremotes/tft/10129_em_ll_riversprite_mushroom_mushroomarmy_inventory.tft_accessories_1616.png
+a5c7e0c4db11017d plugins/rcp-be-lol-game-data/global/default/assets/loadouts/summoneremotes/tft/10130_em_bluebuff_hearthands_inventory.png
 f089f347f56ef34b plugins/rcp-be-lol-game-data/global/default/assets/loadouts/summoneremotes/tft/10130_em_bluebuff_hearthands_inventory.tft_accessories_1616.png
+13511efcd45717b2 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/summoneremotes/tft/10131_em_unbound_leblanc_coven_scheming_inventory.png
 381b8e38c2977da3 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/summoneremotes/tft/10131_em_unbound_leblanc_coven_scheming_inventory.tft_accessories_1616.png
+7064aa92341f8ee0 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/summoneremotes/tft/10132_em_chibi_jinx_soulfighter_huhme_inventory.png
 7049441303c996a9 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/summoneremotes/tft/10132_em_chibi_jinx_soulfighter_huhme_inventory.tft_accessories_1616.png
+5d759ab6e8706969 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/summoneremotes/tft/10133_em_unbound_aphelios_spiritblossom_coolcalm_inventory.png
 726d17ce9a82afaa plugins/rcp-be-lol-game-data/global/default/assets/loadouts/summoneremotes/tft/10133_em_unbound_aphelios_spiritblossom_coolcalm_inventory.tft_accessories_1616.png
 47deb29eb4f571d0 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/summoneremotes/tft/4268_we_studied_the_blade_inventory.accessories_13_13.png
 157d6b1a704117dd plugins/rcp-be-lol-game-data/global/default/assets/loadouts/summoneremotes/tft/4268_we_studied_the_blade_inventory.png
@@ -58470,9 +58482,11 @@ b3829a32024c1144 plugins/rcp-be-lol-game-data/global/default/assets/loot/compani
 b7fa53e6aef3c918 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/fishball/loot_fishball_base_variant5_tier1.ll_fishball_base_variant5.png
 eee034c9aa3df3b4 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/fishball/loot_fishball_base_variant5_tier1.png
 23e1fecdf3122c87 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/floral/loot_floral_base_variant1_tier1.ll_floral_base_variant1.png
+39b3dc3ba576d749 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/floral/loot_floral_base_variant1_tier1.png
 dd9ffc744bf36d31 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/floral/loot_floral_base_variant2_tier1.ll_floral_base_variant2.png
 e4884d12621fa61a plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/floral/loot_floral_base_variant3_tier1.ll_floral_base_variant3.png
 ebf9b1402769bbc9 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/floral/loot_floral_base_variant4_tier1.ll_floral_base_variant4.png
+5805fb40088f89cf plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/floral/loot_floral_base_variant4_tier1.png
 df14aa20cd3b4da0 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/gargoyle/loot_egg_large_gargoyle.png
 1f32dadfe17636d5 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/gargoyle/loot_gargoyle_blackmist_tier1.littlelegends_10_01.png
 5f3a00e7bbc4be62 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/gargoyle/loot_gargoyle_blackmist_tier1.png
@@ -59659,6 +59673,7 @@ b147578e1a15f620 plugins/rcp-be-lol-game-data/global/default/assets/loot/compani
 3751f911427fe639 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/penguknight/loot_penguknight_cosmic_spacegod_tier1.ll_pengu_cosmic_spacegod.png
 3d968bce08675a0e plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/penguknight/loot_penguknight_cosmic_spacegod_tier1.png
 583a6e24ce62fdd6 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/penguknight/loot_penguknight_cosmic_strategygod_tier1.ll_pengu_cosmic_strategygod.png
+e4d25ad9b6624ae1 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/penguknight/loot_penguknight_cosmic_strategygod_tier1.png
 0d6b4ca9bfd4763c plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/penguknight/loot_penguknight_dark_tier1.companions.png
 63ff3d514aaac0d3 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/penguknight/loot_penguknight_dark_tier1.png
 a30d6a8291961e34 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/penguknight/loot_penguknight_dark_tier2.companions.png
@@ -60103,6 +60118,7 @@ f5735a223daea103 plugins/rcp-be-lol-game-data/global/default/assets/loot/compani
 c159edbb3bc90ff1 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/seaangel/loot_seaangel_base_varant5_tier1.ll_seaangel_base.png
 ff4ee752630c22d7 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/seaangel/loot_seaangel_base_varant5_tier1.png
 148b641e1edcc882 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/seaangel/loot_seaangel_ranked_ranked_tier1.ll_seaangel_ranked.png
+61c6b738f3c94762 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/seaangel/loot_seaangel_ranked_ranked_tier1.png
 bff5afdc2f2e7e5a plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/sennabunny/loot_egg_large_sennabunny.png
 26d6d1bda1014f68 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/sennabunny/loot_sennabunny_beatmaker_tier1.9_22_little_legends.png
 c9fbb54a0c2cbf61 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/sennabunny/loot_sennabunny_beatmaker_tier1.png
@@ -60772,6 +60788,7 @@ c6d652990c8a3873 plugins/rcp-be-lol-game-data/global/default/assets/loot/compani
 2e4d5f3e5a231305 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/spongefish/loot_spongefish_base_variant2_tier1.ll_spongefish_base_variant2.png
 1ee6a488ec0c45c6 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/spongefish/loot_spongefish_base_variant2_tier1.png
 c23a67ada7be47fc plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/spongefish/loot_spongefish_base_variant3_tier1.ll_spongefish_base_variant3.png
+5c2887f93131e065 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/spongefish/loot_spongefish_base_variant3_tier1.png
 b2ec5e49d725b5c7 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/spongefish/loot_spongefish_base_variant4_tier1.ll_spongefish_base_variant4.png
 018a02c9b1e70c21 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/spongefish/loot_spongefish_base_variant4_tier1.png
 06ca6325e312bc91 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/starbunny/loot_starbunny_base_classic_tier1.ll_starbunny_base_classic.png
@@ -60880,6 +60897,7 @@ e8e0774fcab79a86 plugins/rcp-be-lol-game-data/global/default/assets/loot/compani
 27dd4c71ec3b6987 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/tftavatar/loot_tftavatar_magicstudent_magicstudent_tier1.ll_tftavatar_magicstudent.png
 cccd7f35be66fa50 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/tftavatar/loot_tftavatar_magicstudent_magicstudent_tier1.png
 cd0c23772b36b1d4 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/tftavatar/loot_tftavatar_mushroom_mushroom_tier1.ll_tftavatar_mushroom.png
+0ddd37a20488e0a4 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/tftavatar/loot_tftavatar_mushroom_mushroom_tier1.png
 1a241056a8ee32b3 plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/tftavatar/loot_tftavatar_noxes_noxes_tier1.ll_tftavatar_noxes.png
 6f3a92c531f2310a plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/tftavatar/loot_tftavatar_noxes_noxes_tier1.png
 0539fd68e620218c plugins/rcp-be-lol-game-data/global/default/assets/loot/companions/tftavatar/loot_tftavatar_set11updatebattlepass_triumph_tier1.ll_tftavatar_set11updatebattlepass.png
